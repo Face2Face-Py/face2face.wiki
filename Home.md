@@ -6,3 +6,4 @@ Face2Face consiste em um programa que detecta emoções e reage em um post do Fa
 Reconhecimento facial
 
 ### 8 de Maio de 2017:
+Começo do código de treinamento de emoções.
