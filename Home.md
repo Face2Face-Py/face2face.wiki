@@ -10,3 +10,7 @@ Reconhecimento facial
 ### 8 de Maio de 2017:
 Começo do código de treinamento de emoções.
 
+[Começo da interação com facebook](https://vimeo.com/217178298)
+
+### 11 de Maio
+[Reações](https://vimeo.com/217178639)
